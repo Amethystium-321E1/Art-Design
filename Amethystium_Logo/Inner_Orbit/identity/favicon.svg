@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" role="img" aria-labelledby="title">
+  <title id="title">Amethystium</title>
+  <rect width="16" height="16" rx="2.2" fill="#0B0713"/>
+  <path id="small-mark" fill-rule="evenodd" fill="#C4B5FD" d="M9.4 .6 L13.53 3.62 Q13.73 3.77 13.7 4.04 L13.02 10.97 Q13 11.15 12.85 11.29 L7.69 15.34 Q7.49 15.5 7.26 15.34 L2.43 12.05 Q2.26 11.94 2.29 11.67 L2.87 4.95 Q2.89 4.76 3.04 4.63 L9.00 .6 Q9.2 .46 9.4 .6 Z M7.2 3 L4.65 4.94 L4.14 9.67 Q6.94 8.81 10.58 6.24 Q8.47 6.99 6.49 7.04 L6.6 4.6 Z M11.49 8.14 Q8.31 10.04 4.92 10.99 L7.52 13.58 L10.91 10.94 Z"/>
+</svg>
