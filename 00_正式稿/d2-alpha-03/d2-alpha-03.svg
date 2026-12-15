@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="158.4699 67.6600 706.9252 888.5800" width="31.822695mm" height="40mm" role="img" aria-labelledby="title desc">
+  <title id="title">Amethystium · d2-alpha-03 · 晶盾全标 · 白色星轨与双色紫晶</title>
+  <desc id="desc">晶盾全标正式稿。贴近盾框的左格为亮紫，右格为主紫，其余 30 格填白。香槟金色标示金属区域，深紫底衬紫晶。晶盾高 40 mm，保留 AMETHYSTIUM 原铭牌字形。</desc>
+  <g id="metal">
+    <path id="metal-outline" fill="#E1BF87" fill-rule="evenodd" d="M508.54 69.15L457.13 128.5Q455.78 130.11 455.89 131.01L457.77 147.61C431.07 152.64 406.18 159.36 381.5 169.24C358.61 178.7 338.46 190.03 316.84 204.24L305.12 190.12C279.82 186.8 259.39 183.26 233.69 180.52L230.59 182.61C230.19 206.93 232.07 229.91 232.54 256.57L245.68 269.11L235.42 281.35C215.12 285.17 199.49 288.2 180.22 292.32L177.48 294.35C180.96 312.34 187.32 327.55 192.46 346.11L195.74 348.87C183.4 376.44 173.39 402.72 167.18 431.5C161.43 458.05 158.45 485.26 158.47 512.5C158.64 543.22 162.69 573.87 170.37 603.5C179.21 636.71 191.77 664.79 209.28 696.91L209.27 749.19L263.77 794.64L253.01 794.63L227.83 820L227.78 877.07C237.22 886.28 245.55 895.69 253.54 902.39L445.38 902.35L508.9 954.96Q512.0 957.52 515.1 954.96L578.27 902.38L770.33 902.38C778.5 895.79 786.99 886.04 796.16 877.27L796.18 819.94L770.74 794.6L761.46 794.57L761.43 793.55L814.7 749.24L814.82 695.89C832.19 665.8 845 635.37 853.83 602.5C861.89 570.88 865.87 538.22 865.35 505.5C865.09 477.5 861.32 449.6 854.73 422.5C848.45 396.92 838.97 373.78 828.12 348.9L831.47 345.94L846.82 295.5L843.62 292.33C825.52 289.19 807.46 283.37 789.55 282.78L778.4 269.11L791.52 256.32L793.55 184.47L792.27 181.38L789.24 180.31L718.65 190.18L707.21 203.91C684.56 189.41 663.43 177.76 639.5 168.18C615.71 158.64 592.09 152.75 566.05 147.72L568 130.99L515.35 69.15Q511.95 66.17 508.54 69.15Z" data-part="metal" />
+  </g>
+  <g id="orbit">
+    <path id="orbit-01" fill="#5B3082" fill-rule="evenodd" d="M788.54 445.77C795.92 474.83 797.32 507.75 794.76 538.5C793.97 548.69 792.42 557.12 791.07 568.25L764.8 542.75C763.83 527.98 764.64 510.25 764.39 492.96Z" data-part="orbit" />
+    <path id="orbit-02" fill="#9861CE" fill-rule="evenodd" d="M235.42 446.27L259.48 492.64C259.3 508.66 259.78 527.73 259.09 542.57L232.82 568.25C227.53 535.31 226.37 504.55 230.29 472.5L234.19 447.44Z" data-part="orbit" />
+    <path id="orbit-03" fill="#FFFFFF" fill-rule="evenodd" d="M818.05 522.3L818.96 522.3C825.14 537.86 828.5 551.94 831.98 569.04C823.09 584.95 811.89 599.44 799.44 614.58C797.21 612.48 795.07 610.4 793.73 609.11C795.19 577.44 800.6 548.62 818.05 522.3Z" data-part="orbit" />
+    <path id="orbit-04" fill="#FFFFFF" fill-rule="evenodd" d="M205.14 521.51C220.79 542.79 225.29 568.72 229.98 594.5L230.13 609.05L224.29 614.37C212.51 599.7 201.41 585.95 192.13 569.47C195.21 552.8 198.65 538.83 205.14 521.51Z" data-part="orbit" />
+    <path id="orbit-05" fill="#FFFFFF" fill-rule="evenodd" d="M203.86 353.49L229.64 367.14L230.3 368.48L212.83 402.15L215.74 408.09C206.75 420.18 199.08 430.51 190.15 442.92C188.11 410.83 188.45 382.79 203.86 353.49Z" data-part="orbit" />
+    <path id="orbit-06" fill="#FFFFFF" fill-rule="evenodd" d="M818.37 354.2L820.03 354.2C834.5 379.78 835.67 409.19 833.88 437.5L833.31 442.7C824.2 428.67 818.22 421.21 808.12 408.76C808.47 408.04 810.69 403.13 811.09 402.19L793.34 367.8Z" data-part="orbit" />
+    <path id="orbit-07" fill="#FFFFFF" fill-rule="evenodd" d="M804.18 415.31C815.65 428.42 823.82 441.79 831.99 454.75C828.41 473.04 824.88 485.76 818.48 503.1C803.79 480.43 799.43 462.15 795.01 433.65Z" data-part="orbit" />
+    <path id="orbit-08" fill="#FFFFFF" fill-rule="evenodd" d="M219.32 415.76C222.43 420.55 226.48 429.52 228.79 433.59C224.62 460.12 220.42 480.81 205.43 502.95C199.1 485.93 195.25 472.56 191.71 455.09C200.04 441.63 207.96 429.15 219.32 415.76Z" data-part="orbit" />
+    <path id="orbit-09" fill="#FFFFFF" fill-rule="evenodd" d="M837.23 465.28C845.77 480.83 851.01 496.84 856.06 511.87C850.51 529.87 845.47 542.28 837.42 559.64C833.33 541.57 829 528.62 822.59 512C828.45 497.82 833.48 481.6 837.23 465.28Z" data-part="orbit" />
+    <path id="orbit-10" fill="#FFFFFF" fill-rule="evenodd" d="M186.3 464.43C190.66 482.62 195.15 497.02 201.2 512.13C194.97 528.69 190.72 541.38 186.59 559.81C178.42 542.11 173.31 529.73 167.96 512.05C172.8 496.23 178.62 481.43 186.3 464.43Z" data-part="orbit" />
+    <path id="orbit-11" fill="#FFFFFF" fill-rule="evenodd" d="M190.39 580.76C201.33 597.21 207.66 605.53 219.78 619.19L209.24 629.95C208.74 646.22 210.2 660.86 208.5 675.74C195.52 655.12 190.42 630.67 189.78 606.5C189.31 597.56 190.13 591.12 190.39 580.76Z" data-part="orbit" />
+    <path id="orbit-12" fill="#FFFFFF" fill-rule="evenodd" d="M832.42 582.28L833.35 582.28C836.02 615.07 832.4 647.38 815.71 676.37L814.74 674.8L814.83 630.41L804.35 619.33C814.63 607.7 823.69 595.96 832.42 582.28Z" data-part="orbit" />
+    <path id="orbit-13" fill="#FFFFFF" fill-rule="evenodd" d="M591.14 162.5C620.01 168.28 648.24 180.27 674.5 194.28L700.47 210.21L699.8 210.96C681.8 207.1 663.28 203.88 646.01 203.64C629.1 187.16 611.39 173.4 591.14 162.5Z" data-part="orbit" />
+    <path id="orbit-14" fill="#FFFFFF" fill-rule="evenodd" d="M432.84 162.5C424.36 167.5 415.41 172.09 407.5 178.15L393.5 189.18L378.32 203.64C371.15 204.18 363 203.95 355.5 205.12C345.7 206.42 336.04 208.28 326.5 210.87L322.89 210.58L349.5 194.38C357.97 189.66 366.66 185.28 375.5 181.29L400.5 171.3C411.18 168.31 421.96 163.51 432.84 162.5Z" data-part="orbit" />
+    <path id="orbit-15" fill="#FFFFFF" fill-rule="evenodd" d="M381.03 211.12C390.22 210.91 396.21 212.3 406.66 213.47L405.54 216.91L410.12 227.17L354.46 250.29L353.65 247.64C361.51 234.09 371.25 223.17 381.03 211.12Z" data-part="orbit" />
+    <path id="orbit-16" fill="#FFFFFF" fill-rule="evenodd" d="M641.91 210.69C652.5 221.61 661.89 234.05 670.11 247.67L669.64 250.11L613.67 227.37L618.32 216.99L617.61 213.3Z" data-part="orbit" />
+    <path id="orbit-17" fill="#FFFFFF" fill-rule="evenodd" d="M370.24 210.91L370.19 212.03C362.13 222.7 355.95 231.09 347.96 241.97L327.83 217.98C342.62 213.92 355.68 212.26 370.24 210.91Z" data-part="orbit" />
+    <path id="orbit-18" fill="#FFFFFF" fill-rule="evenodd" d="M652.94 211.16C668.73 212.11 680.56 214.22 695.88 218.02L675.86 241.91Z" data-part="orbit" />
+    <path id="orbit-19" fill="#FFFFFF" fill-rule="evenodd" d="M181.47 410.85C181.03 425.03 182.61 439.73 184.68 453.04C178.79 464.07 172.5 477.04 168.20 488.38C169.58 461.73 174.4 435.66 181.47 410.85Z" data-part="orbit" />
+    <path id="orbit-20" fill="#FFFFFF" fill-rule="evenodd" d="M842.53 410.85C842.97 425.03 841.39 439.73 839.32 453.04C845.21 464.07 851.5 477.04 855.80 488.38C854.42 461.73 849.6 435.66 842.53 410.85Z" data-part="orbit" />
+    <path id="orbit-21" fill="#FFFFFF" fill-rule="evenodd" d="M168.49 536.5C173.25 548.49 179.22 559.53 184.73 571.8L183.02 586.5L182.5 614.12C180.47 609.83 179.62 605.06 178.25 600.5L172.25 572.5C170.54 560.61 168.27 548.51 168.49 536.5Z" data-part="orbit" />
+    <path id="orbit-22" fill="#FFFFFF" fill-rule="evenodd" d="M855.74 536.44C855.94 536.81 855.97 540.84 855.67 542.5L851.71 572.5L845.93 599.5L841.5 613.92L840.94 586.5L839.42 571.44C844.87 559.95 850.22 548.51 855.74 536.44Z" data-part="orbit" />
+    <path id="orbit-23" fill="#FFFFFF" fill-rule="evenodd" d="M459.32 159.58L463.22 190.45L429.73 172.13C440.3 167.44 449.45 162.28 459.32 159.58Z" data-part="orbit" />
+    <path id="orbit-24" fill="#FFFFFF" fill-rule="evenodd" d="M564.25 160.33L565.46 159.78C575.67 163.3 583.56 167.23 594.1 172.31L560.67 190.25Z" data-part="orbit" />
+    <path id="orbit-25" fill="#FFFFFF" fill-rule="evenodd" d="M426.2 174.73L409.94 206.52L387.85 203.89C401.44 192.01 410.1 184.39 426.2 174.73Z" data-part="orbit" />
+    <path id="orbit-26" fill="#FFFFFF" fill-rule="evenodd" d="M597.99 175.12C613.68 184.18 622.2 192.11 636.01 203.94L613.68 206.48Z" data-part="orbit" />
+    <path id="orbit-27" fill="#FFFFFF" fill-rule="evenodd" d="M754.26 292.23L755.81 292.23L758.05 303.84L735.62 318.97L730.66 314.06Z" data-part="orbit" />
+    <path id="orbit-28" fill="#FFFFFF" fill-rule="evenodd" d="M268.11 292.32L269.25 291.84L293.38 314.03L288.49 318.93L265.94 303.78Z" data-part="orbit" />
+    <path id="orbit-29" fill="#FFFFFF" fill-rule="evenodd" d="M251.9 275.05L262.81 285.83L259.35 299.49L241.57 287.43Z" data-part="orbit" />
+    <path id="orbit-30" fill="#FFFFFF" fill-rule="evenodd" d="M771.08 276.24L772.45 275.89L782.29 287.57L764.55 299.31L761.09 285.79Z" data-part="orbit" />
+    <path id="orbit-31" fill="#FFFFFF" fill-rule="evenodd" d="M219.71 490.5C219.66 507.43 219.69 517.23 219.8 534.06L209.05 512.49Z" data-part="orbit" />
+    <path id="orbit-32" fill="#FFFFFF" fill-rule="evenodd" d="M804.09 490.25L814.81 512.49L804.11 533.87Z" data-part="orbit" />
+  </g>
+  <g id="shield-face">
+    <path id="shield-surface" fill="#1F122F" fill-rule="evenodd" d="M505.9 290.05Q511.7 288.94 517.4 290.05L679.6 317.91L726.0 365.5V707.19L621.32 794.74H402.65L297.96 707.37V365.59L344.02 317.92Z" data-part="ground" />
+  </g>
+  <g id="crystal">
+    <path id="cluster-wire" fill="#E1BF87" fill-rule="evenodd" d="M524.71 318.68L413.98 374.26L318.98 482.16L358.85 623.5L357.46 651.79L518.97 771.95L559.82 734.51L652.25 700.93L689.95 622.18L670.04 600.58L693.02 532.44L657.89 461.79L669.84 425.5L670.87 418.55L539.5 328.08Z" data-part="metal" />
+    <path id="crystal-01" fill="#9861CE" fill-rule="evenodd" d="M525.04 331.59L478.22 412.86L529.01 567.25L557.77 570.97L587.68 437.78Z" data-part="coreL" />
+    <path id="crystal-02" fill="#5B3082" fill-rule="evenodd" d="M471.42 417.84L411.69 446.02L480.5 626.78L522.21 570.66L472.26 418.88Z" data-part="coreD" />
+    <path id="crystal-03" fill="#5B3082" fill-rule="evenodd" d="M660.21 426.24L594.83 440.23L565.31 571.71L582.8 574.02L619.64 521.5L648.84 461.5Z" data-part="coreD" />
+    <path id="crystal-04" fill="#EACBFF" fill-rule="evenodd" d="M537.24 337.51L593.46 432.79L655.4 419.47L655.31 418.66Z" data-part="coreP" />
+    <path id="crystal-05" fill="#9861CE" fill-rule="evenodd" d="M331.58 483.67L384.38 527.13L414.59 474.87L404.74 449.46Z" data-part="coreL" />
+    <path id="crystal-06" fill="#5B3082" fill-rule="evenodd" d="M418.03 382.91L401.89 401.5L340.4 471.25L405.12 440.84L451.26 393.82Z" data-part="coreD" />
+    <path id="crystal-07" fill="#9861CE" fill-rule="evenodd" d="M623.62 528.91L589.28 577.94L611.96 606.12L652.37 564.42Z" data-part="coreL" />
+    <path id="crystal-08" fill="#5B3082" fill-rule="evenodd" d="M474.61 668.24L517.41 754.89L534.47 683.16Z" data-part="coreD" />
+    <path id="crystal-09" fill="#9861CE" fill-rule="evenodd" d="M604.71 618.7L572.1 631.49L537.75 743.1L554.69 726.5L582.92 672.5Z" data-part="coreL" />
+    <path id="crystal-10" fill="#9861CE" fill-rule="evenodd" d="M639.7 615.83L623.5 630.97L594.63 669.89L614.95 677.63L675.29 625.86Z" data-part="coreL" />
+    <path id="crystal-11" fill="#EACBFF" fill-rule="evenodd" d="M454.18 578.95L430.18 639.36L465.92 657.25L475.34 634.25Z" data-part="coreP" />
+    <path id="crystal-12" fill="#5B3082" fill-rule="evenodd" d="M377.56 639.32L369.21 649.56L431.7 696.32L422.08 644.36Z" data-part="coreD" />
+    <path id="crystal-13" fill="#5B3082" fill-rule="evenodd" d="M346.5 505.84L375.62 547.5L400.57 599.4L415.94 580.48L403.44 552.66Z" data-part="coreD" />
+    <path id="crystal-14" fill="#5B3082" fill-rule="evenodd" d="M489.32 635.51L488.78 636.47L537.11 671.07L549.55 619.37Z" data-part="coreD" />
+    <path id="crystal-15" fill="#9861CE" fill-rule="evenodd" d="M418.05 483.88L390.13 531.83L407.95 546.86L437.15 534.2Z" data-part="coreL" />
+    <path id="crystal-16" fill="#5B3082" fill-rule="evenodd" d="M589.64 675.8L564.58 723.31L638.73 696.59L606.5 682.24Z" data-part="coreD" />
+    <path id="crystal-17" fill="#9861CE" fill-rule="evenodd" d="M446.95 577.55L427.51 596.32L423.49 596.04L419.32 588.22L383.4 632.49L422.92 637.05Z" data-part="coreL" />
+    <path id="crystal-18" fill="#5B3082" fill-rule="evenodd" d="M652.61 471.09L628.92 519.9L680.89 527.78L658.89 483.5Z" data-part="coreD" />
+    <path id="crystal-19" fill="#5B3082" fill-rule="evenodd" d="M475.7 689.56L443.74 705.02L507.93 752.72L477.45 690.6Z" data-part="coreD" />
+    <path id="crystal-20" fill="#5B3082" fill-rule="evenodd" d="M632.4 528.11L661.18 563.23L660.75 593.39L662.68 594.9L682.69 535.54Z" data-part="coreD" />
+    <path id="crystal-21" fill="#5B3082" fill-rule="evenodd" d="M430.3 647.51L439.76 698.72L473.34 682.46L464.99 665.2Z" data-part="coreD" />
+    <path id="crystal-22" fill="#9861CE" fill-rule="evenodd" d="M526.27 577.96L521.03 584.5L489.3 627.72L548.9 611.84Z" data-part="coreL" />
+    <path id="crystal-23" fill="#5B3082" fill-rule="evenodd" d="M335.5 505.2L341.23 529.5L362.5 604.67L367.99 549.09Z" data-part="coreD" />
+    <path id="crystal-24" fill="#5B3082" fill-rule="evenodd" d="M506.5 347.88L504.5 349.68L426.85 429.5L471.48 409.53Z" data-part="coreD" />
+    <path id="crystal-25" fill="#5B3082" fill-rule="evenodd" d="M374.3 561.6L367.23 634.5L366.82 641.14L395.41 605.66Z" data-part="coreD" />
+    <path id="crystal-26" fill="#EACBFF" fill-rule="evenodd" d="M503.5 339.45L453.5 364.18L427.24 377.86L457.14 387.64Z" data-part="coreP" />
+    <path id="crystal-27" fill="#9861CE" fill-rule="evenodd" d="M440 541.45L411.8 553.17L426.93 586.64L448.91 564.72Z" data-part="coreL" />
+    <path id="crystal-28" fill="#9861CE" fill-rule="evenodd" d="M584.47 584.12L560.12 613.65L570.21 624.22L605.67 610.21Z" data-part="coreL" />
+    <path id="crystal-29" fill="#5B3082" fill-rule="evenodd" d="M672.93 637.54L625.5 678.19L622.25 681.07L646.69 692.12Z" data-part="coreD" />
+    <path id="crystal-30" fill="#5B3082" fill-rule="evenodd" d="M653.68 573.72L615 613.66L601.5 647.88L619.94 623.5L653.41 593.47Z" data-part="coreD" />
+    <path id="crystal-31" fill="#5B3082" fill-rule="evenodd" d="M556.77 621.1L529.31 737.5L527.5 750.1L564.84 629.66Z" data-part="coreD" />
+    <path id="crystal-32" fill="#5B3082" fill-rule="evenodd" d="M533.57 575.37L555.3 607.89L577.16 581.12L565.5 579.32Z" data-part="coreD" />
+    <path id="crystal-33" fill="#9861CE" fill-rule="evenodd" d="M481.09 640.08L472.82 660.09L515.5 670.92L517.5 671.24L519.5 671.86L521.5 672.17L523.5 672.81L528.29 673.96Z" data-part="coreL" />
+    <path id="crystal-34" fill="#9861CE" fill-rule="evenodd" d="M656.92 600.24L646.21 610.09L672.39 617.22L672.77 616.61Z" data-part="coreL" />
+  </g>
+  <g id="crown">
+    <path id="crown-01" fill="#36214F" fill-rule="evenodd" d="M557.97 138.4L515.31 165.79L515.38 250.5L543.33 255.25Z" data-part="rimD" />
+    <path id="crown-02" fill="#D1ACEE" fill-rule="evenodd" d="M465.76 138.05L480.7 255.11L508.49 250.54L508.54 165.96Z" data-part="rimP" />
+    <path id="crown-03" fill="#7543A1" fill-rule="evenodd" d="M303.73 202.43L292.77 244.28L326.28 281.56L363.71 275.46Z" data-part="rimL" />
+    <path id="crown-04" fill="#7543A1" fill-rule="evenodd" d="M720.15 202.39L660.96 274.59L661.38 275.56L697.63 281.6L731 244.38Z" data-part="rimL" />
+    <path id="crown-05" fill="#36214F" fill-rule="evenodd" d="M244.76 256.1L299.32 307.65L320.75 285.55L287.99 249.03Z" data-part="rimD" />
+    <path id="crown-06" fill="#36214F" fill-rule="evenodd" d="M735.83 249.29L703.02 285.58L724.6 307.56L779.41 255.78Z" data-part="rimD" />
+    <path id="crown-07" fill="#36214F" fill-rule="evenodd" d="M515.33 82.88L515.21 157.78L557.11 131.01Z" data-part="rimD" />
+    <path id="crown-08" fill="#7543A1" fill-rule="evenodd" d="M508.56 82.6L466.96 131.05L507.56 157.22L508.58 156.66Z" data-part="rimL" />
+    <path id="crown-09" fill="#D1ACEE" fill-rule="evenodd" d="M413.6 235.06L362.5 256.22L360.44 257.59L373.35 273.43L427.06 264.42Z" data-part="rimP" />
+    <path id="crown-10" fill="#36214F" fill-rule="evenodd" d="M610.24 235.24L596.64 264.36L650.33 273.49L663.61 257.29Z" data-part="rimD" />
+    <path id="crown-11" fill="#36214F" fill-rule="evenodd" d="M588.33 185.53L559.2 201.2L552.19 256.82L565.56 259.22Z" data-part="rimD" />
+    <path id="crown-12" fill="#D1ACEE" fill-rule="evenodd" d="M435.55 185.69L458.17 259.16L471.69 256.69L464.64 201.38Z" data-part="rimP" />
+    <path id="crown-13" fill="#7543A1" fill-rule="evenodd" d="M429.13 188.31L414.97 216.47L436.1 262.7L451.72 260.2Z" data-part="rimL" />
+    <path id="crown-14" fill="#7543A1" fill-rule="evenodd" d="M594.48 188.44L574.22 253.5L572.62 260.27L587.49 262.83L608.91 216.65Z" data-part="rimL" />
+    <path id="crown-15" fill="#36214F" fill-rule="evenodd" d="M239.48 194.94L241.3 249.8L281.46 243.4L282.05 242.54Z" data-part="rimD" />
+    <path id="crown-16" fill="#36214F" fill-rule="evenodd" d="M784.2 195.42L742.31 241.92L742.31 243.44L782.51 249.71Z" data-part="rimD" />
+    <path id="crown-17" fill="#7543A1" fill-rule="evenodd" d="M725.98 198.31L736.42 238.35L779.29 190.78Z" data-part="rimL" />
+    <path id="crown-18" fill="#7543A1" fill-rule="evenodd" d="M790.1 293.02L741.72 325.3L757.6 341.77L787.38 324.55Z" data-part="rimL" />
+    <path id="crown-19" fill="#7543A1" fill-rule="evenodd" d="M244.64 190.91L287.28 238.32L297.81 198.31Z" data-part="rimL" />
+    <path id="crown-20" fill="#7543A1" fill-rule="evenodd" d="M233.96 293.17L236.34 324.48L266.21 341.73L282.02 325.26Z" data-part="rimL" />
+    <path id="crown-21" fill="#36214F" fill-rule="evenodd" d="M189.22 304.57L199.53 338.81L225.34 326.45L225.31 325.64Z" data-part="rimD" />
+    <path id="crown-22" fill="#36214F" fill-rule="evenodd" d="M834.6 304.65L798.75 325.46L798.81 326.47L824.32 338.91Z" data-part="rimD" />
+    <path id="crown-23" fill="#7543A1" fill-rule="evenodd" d="M194.47 298.72L193.22 299.51L229.41 320.66L227.16 291.79Z" data-part="rimL" />
+    <path id="crown-24" fill="#7543A1" fill-rule="evenodd" d="M796.76 291.91L794.57 320.34L830.32 299.46L828.99 298.63Z" data-part="rimL" />
+    <path id="crown-25" fill="#36214F" fill-rule="evenodd" d="M232.64 330.06L204.97 343.68L259.15 373.11L259.87 345.97Z" data-part="rimD" />
+    <path id="crown-26" fill="#7543A1" fill-rule="evenodd" d="M791.15 330.06L764.06 345.77L764.46 373.35L818.65 343.6Z" data-part="rimL" />
+    <path id="crown-27" fill="#7543A1" fill-rule="evenodd" d="M238.5 371.96L223.51 401.2L259.36 423.18L259.31 383.24Z" data-part="rimL" />
+    <path id="crown-28" fill="#7543A1" fill-rule="evenodd" d="M785.22 372.02L764.45 383.38L764.32 423.41L800.12 401.1Z" data-part="rimL" />
+    <path id="crown-29" fill="#36214F" fill-rule="evenodd" d="M227.48 411.44L248.11 451.5L259.25 472.17L259.61 431.01Z" data-part="rimD" />
+    <path id="crown-30" fill="#36214F" fill-rule="evenodd" d="M764.28 431.33L764.47 472.96L796.16 411.27Z" data-part="rimD" />
+  </g>
+  <g id="shield-frame">
+    <path id="shield-frame-01" fill="#36214F" fill-rule="evenodd" d="M268.62 355.53L268.53 716.68L269.51 717.49L289.54 707.45L289.59 390.5L289.52 365.82Z" data-part="rimD" />
+    <path id="shield-frame-02" fill="#36214F" fill-rule="evenodd" d="M755.2 355.61L734.44 365.89L734.44 707.4L755.29 718.17Z" data-part="rimD" />
+    <path id="shield-frame-03" fill="#7543A1" fill-rule="evenodd" d="M764.46 554.37L764.33 726.33L682.61 794.75L714.73 794.58L785.96 735.07L785.83 575.29Z" data-part="rimL" />
+    <path id="shield-frame-04" fill="#7543A1" fill-rule="evenodd" d="M259.37 554.66L238.08 575.43L238.01 735.34L309.37 794.77L341.08 794.58L259.38 726.18Z" data-part="rimL" />
+    <path id="shield-frame-05" fill="#36214F" fill-rule="evenodd" d="M515.25 259.88L515.45 281.36L534.5 284.81L680.61 309.46L692.14 289.94Z" data-part="rimD" />
+    <path id="shield-frame-06" fill="#36214F" fill-rule="evenodd" d="M335.5 289.17L331.7 290.1L343.26 309.43L488.5 284.78L508.39 281.19L508.59 259.83Z" data-part="rimD" />
+    <path id="shield-frame-07" fill="#36214F" fill-rule="evenodd" d="M793.65 621.46L793.62 738.52L726.39 794.63L746.37 794.77L806.08 745.07L806.09 633.43Z" data-part="rimD" />
+    <path id="shield-frame-08" fill="#36214F" fill-rule="evenodd" d="M230.31 621.29L217.95 633.34L217.99 745.37L277.29 794.67L297.36 794.64L230.28 738.59Z" data-part="rimD" />
+    <path id="shield-frame-09" fill="#36214F" fill-rule="evenodd" d="M697.86 293.25L686.6 312.46L691.24 317.5L732.29 359.78L752.52 349.73Z" data-part="rimD" />
+    <path id="shield-frame-10" fill="#36214F" fill-rule="evenodd" d="M326.06 293.32L274.21 346.5L271.24 349.58L291.35 359.73L321.9 328.5L337.22 312.44Z" data-part="rimD" />
+    <path id="shield-frame-11" fill="#36214F" fill-rule="evenodd" d="M292.03 713.77L270.9 724.06L355.62 794.79L388.63 794.64Z" data-part="rimD" />
+    <path id="shield-frame-12" fill="#36214F" fill-rule="evenodd" d="M731.86 713.69L646.5 785.1L635.34 794.68L668.28 794.73L752.89 724.09Z" data-part="rimD" />
+  </g>
+  <g id="keel">
+    <path id="keel-01" fill="#36214F" fill-rule="evenodd" d="M531.85 902.1L515.23 915.8L515.29 943.47L564.58 902.3Z" data-part="rimD" />
+    <path id="keel-02" fill="#36214F" fill-rule="evenodd" d="M459.64 902.25L465.5 907.66L508.34 943.33L508.44 916.1L506.5 913.99L492.16 902.22Z" data-part="rimD" />
+  </g>
+  <g id="nameplate">
+    <path id="nameplate-01" fill="#2F153E" fill-rule="evenodd" d="M256.8 803.83L236.87 823.85L236.88 873.14L257.01 893.19L767.19 893.2L787.07 873.08L787.07 823.73L767.12 803.84Z" data-part="banner" />
+  </g>
+  <g id="wordmark" aria-label="AMETHYSTIUM">
+    <path id="letter-01-A" fill="#FAEBCF" fill-rule="evenodd" d="M285.33 826.86L292.73 826.79L311.69 870.12L303.38 870.04L299.18 860.4L297.91 859.92L279.02 859.92L274.65 870.05L266.81 869.95ZM281.95 852.98L296.23 853.04L288.88 836.37Z" data-part="text" />
+    <path id="letter-02-M" fill="#FAEBCF" fill-rule="evenodd" d="M321.05 826.95L329.37 826.94L342.43 847.6L355.49 826.92L363.68 826.89L363.74 870.09L355.88 870.02L355.99 839.58L342.36 860.46L328.75 839.94L328.71 869.92L321.04 870.22Z" data-part="text" />
+    <path id="letter-03-E" fill="#FAEBCF" fill-rule="evenodd" d="M377.07 826.95L408.98 826.89L408.84 833.99L385.4 834.01L384.91 835.26L384.98 844.92L406.08 845.06L406.19 850.61L405.59 851.86L384.89 851.85L384.84 863.19L409.18 863.11L409.34 870.13L377.2 870.01Z" data-part="text" />
+    <path id="letter-04-T" fill="#FAEBCF" fill-rule="evenodd" d="M417.29 826.96L452.33 826.9L452.27 834.13L438.75 834.17L438.76 870.11L430.93 870.02L430.88 834.16L417.33 834.04Z" data-part="text" />
+    <path id="letter-05-H" fill="#FAEBCF" fill-rule="evenodd" d="M462.63 826.96L470.18 826.98L470.22 844.75L476.5 844.95L490.27 844.94L490.29 827.14L498.22 826.89L498.14 870.01L490.45 870.03L490.37 851.89L470.28 851.99L470.25 870.05L462.5 870.01Z" data-part="text" />
+    <path id="letter-06-Y" fill="#FAEBCF" fill-rule="evenodd" d="M507.04 827.12L515.97 826.86L527.93 846.09L539.81 826.96L548.78 826.91L531.9 853.23L531.9 870.11L523.97 870.03L523.94 853.52Z" data-part="text" />
+    <path id="letter-07-S" fill="#FAEBCF" fill-rule="evenodd" d="M584.88 832.02L581.41 837.5C577.26 834.53 573.84 833.05 569.26 833.05C564.96 833.05 562.29 835.07 562.29 838.12C562.29 841.54 564.86 843.12 572.92 845.02C582.19 847.33 586.39 850.7 586.39 857.99C586.39 865.84 580.06 870.78 570.39 870.78C563.73 870.78 557.65 868.2 553.09 863.69L557.46 858.35C561.95 862.11 566.21 863.92 570.68 863.92C575.32 863.92 578.64 861.87 578.64 858.68C578.64 855.39 576.43 853.87 568.19 851.71C558.81 849.55 554.78 846.42 554.78 839.18C554.78 831.74 560.54 826.14 569.62 826.14C575.67 826.14 580.69 828.18 584.88 832.02Z" data-part="text" />
+    <path id="letter-08-T" fill="#FAEBCF" fill-rule="evenodd" d="M593.74 826.98L629 826.89L628.97 834.09L615.26 834.25L615.18 870.03L607.5 870.02L607.4 834.13L593.79 834.08Z" data-part="text" />
+    <path id="letter-09-I" fill="#FAEBCF" fill-rule="evenodd" d="M639.57 826.99L647.19 827L647.18 870.03L639.53 870.04Z" data-part="text" />
+    <path id="letter-10-U" fill="#FAEBCF" fill-rule="evenodd" d="M660.68 826.96H668.46V851.47C668.46 859.62 672.54 863.84 679.12 863.84C685.7 863.84 689.89 859.69 689.89 851.71V826.96H697.54V851.34C697.54 863.85 690.46 870.73 679.03 870.73C667.60 870.73 660.68 863.95 660.68 851.47Z" data-part="text" />
+    <path id="letter-11-M" fill="#FAEBCF" fill-rule="evenodd" d="M710.4 826.92L718.77 827.04L731.74 847.68L744.89 826.97L753.11 826.98L753.14 869.98L745.45 870.05L745.27 839.95L731.63 860.42L718.17 840.03L718.04 870L710.53 870.04Z" data-part="text" />
+  </g>
+</svg>

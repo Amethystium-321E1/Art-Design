@@ -10,7 +10,7 @@
 
 ### C · 个人署印
 
-两稿都以「𲇡」为本字，保留左「金」、右「紫」的结构。原字对照见 [Kangji 字稿](../../../Kangji/𲇡.pdf)，码位见 [Unicode 扩展 H 字表 U+321E1](https://www.unicode.org/Public/18.0.0/charts/PDF/U31350.pdf#page=48)。
+两稿都以「𲇡」为本字，保留左「金」、右「紫」的结构。原字对照见 [Kangji 字稿](../../Kangji_Original/Kangji/𲇡.pdf)，码位见 [Unicode 扩展 H 字表 U+321E1](https://www.unicode.org/Public/18.0.0/charts/PDF/U31350.pdf#page=48)。
 
 | 方向 | 构图与用途 |
 | --- | --- |

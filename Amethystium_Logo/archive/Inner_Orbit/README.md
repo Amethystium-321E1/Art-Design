@@ -24,4 +24,4 @@
 
 ### 设计出处
 
-原标见 [Blankless.png](../Blankless.png)。日夜色值、Bodoni Moda、Newsreader、IBM Plex Mono 与 U+321E1 署码取自 [Amethystium 个人站](https://amethystium-321e1.github.io/)。署码对应的个人印字见 [Kangji 原稿](../../Kangji/𲇡.pdf)。
+原标见 [Blankless.png](../../Blankless.png)。日夜色值、Bodoni Moda、Newsreader、IBM Plex Mono 与 U+321E1 署码取自 [Amethystium 个人站](https://amethystium-321e1.github.io/)。署码对应的个人印字见 [Kangji 原稿](../Kangji_Original/Kangji/𲇡.pdf)。
