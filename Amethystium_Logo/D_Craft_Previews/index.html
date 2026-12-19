@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D 系列工艺对照 · Amethystium</title>
+<style>
+:root{--ink:#251d2b;--purple:#5b3082;--warm:#faf8f4;--rule:#d5ced2;--gray:#635867;--gold:#b59566;--paper:#fffdfa;--mono:'IBM Plex Mono',Consolas,monospace;--ser:'Noto Serif SC','Songti SC','STSong','SimSun',serif}
+*{box-sizing:border-box}
+html{background:var(--warm);color:var(--ink);font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif}
+body{max-width:1440px;margin:0 auto;padding:0 clamp(18px,4.5vw,72px);font-size:15px}
+button,select{appearance:none;background:none;padding:0;border:none;color:inherit;font:inherit;cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--purple);outline-offset:4px}a{color:var(--purple);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+header,footer,.views,.heading,.row,.caption,.toplinks,.trade,.panels,.onbar,.details{display:flex;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid var(--rule);padding:23px 0 19px}.logo{font:500 29px/1.1 'Bodoni MT','Bodoni Moda',Georgia,'Times New Roman',serif;letter-spacing:-.5px}
+.logo b{font:400 10px var(--mono);letter-spacing:1.5px;color:var(--gray);margin-left:22px;padding-left:22px;border-left:1px solid var(--gold);vertical-align:middle}
+.toplinks{gap:23px;font-size:13px}
+.heading{margin:26px 0 24px;align-items:baseline;gap:18px}h1{font:600 clamp(24px,2.6vw,40px)/1.3 var(--ser);margin:0;letter-spacing:.04em}
+.heading p{font-size:13px;letter-spacing:.02em;color:var(--gray);margin:0}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(260px,23.5vw,350px);gap:clamp(24px,3.2vw,52px);align-items:start}
+.views{display:flex;gap:22px;align-items:center;justify-content:flex-start}
+.views button{font-size:14px;line-height:2;white-space:nowrap;border-bottom:2px solid transparent;color:var(--gray)}
+.views button[aria-pressed=true]{border-color:var(--purple);color:var(--purple);font-weight:600}
+#compare{display:flex;gap:7px;align-items:center;font-size:13px;color:var(--purple);padding:3px 9px;height:31px;border:1px solid var(--purple)}
+#compare[aria-pressed=true]{color:white;background:var(--purple)}
+#compare svg{display:block;width:16px;height:16px}
+.row{min-height:36px;margin-bottom:13px;gap:12px}
+.smallcap{font-family:var(--mono);font-size:11px;letter-spacing:1.6px;color:var(--gray)}
+figure{margin:0}#plate{--cut:50%;position:relative;aspect-ratio:1.6;isolation:isolate;background:#342f3b;overflow:hidden;user-select:none}
+#plate.close{aspect-ratio:1.45}
+#plate img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+#plate.splitting #primary{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#slide{opacity:0;position:absolute;inset:0;width:100%;height:100%;margin:0;z-index:3;cursor:ew-resize;touch-action:pan-y}
+#slide:focus-visible~.splitter .grip{outline:3px solid var(--purple);outline-offset:3px}
+.splitter{position:absolute;top:0;bottom:0;width:2px;left:var(--cut);transform:translateX(-1px);background:white;box-shadow:0 0 2px #30273360;pointer-events:none}
+.grip{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;background:white;color:var(--purple);border-radius:50%;box-shadow:0 2px 14px #2d18353b;display:grid;place-content:center}
+#plate:not(.splitting) .duo{display:none}
+.onbar{gap:14px;padding:0 0 12px;justify-content:space-between}
+.onbar label{display:flex;gap:6px;align-items:center;color:var(--gray);font-size:13px}
+.onbar select{appearance:auto;max-width:100%;padding:5px;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:0}
+#swap{color:var(--purple);padding:3px 7px;font:20px var(--mono);line-height:1.1}
+[hidden]{display:none!important}
+.caption{padding:11px 0;font-size:12px;color:var(--gray);gap:8px}.caption a{white-space:nowrap}
+.trade{min-height:36px;margin:0 0 13px}
+.trade span:first-child{font-size:14px;font-weight:600}
+.trade span:last-child{font:12px var(--mono);color:var(--gray)}
+#picks{display:grid;border-top:1px solid var(--rule)}
+.option{border-bottom:1px solid var(--rule);padding:clamp(10px,1vw,16px) 9px;display:flex;position:relative;align-items:center;text-align:left;gap:clamp(10px,1.1vw,16px);transition:background-color .16s}
+.option[aria-pressed=true]{background:#eee8f1}
+.option[aria-pressed=true]::before{content:'';position:absolute;inset:0 auto 0 0;background:var(--purple);width:3px}
+.option:hover,.option:focus{background:#f1ebf0}
+.option img{display:block;width:clamp(64px,6.45vw,96px);aspect-ratio:1.45;object-fit:cover}
+.option .code{font:600 14px var(--mono);color:var(--purple);margin-right:9px}
+.option b{font-weight:550;font-size:15px}
+.option small{display:block;margin-top:6px;font-size:12px;font-weight:400;color:var(--gray)}
+.description{border-top:1px solid var(--rule);padding-top:15px;margin-top:8px}
+.description h2{font:600 23px/1.5 var(--ser);margin:0 0 7px}
+.description h2 b{font:600 20px var(--mono);color:var(--purple);padding-right:12px;border-right:1px solid var(--gold);margin-right:12px}
+.description p{line-height:1.8;color:#473b4d;font-size:14px;margin:0}
+.description p+p{margin-top:6px}
+#secondDesc{margin-top:13px}
+.details{margin-top:16px;font-size:12px;color:var(--gray);gap:8px}
+#testnote,#mobileTest{white-space:pre-line}#testnote{line-height:1.85;font-size:13px;padding:17px 2px 0;margin:0;color:var(--gray)}
+#testnote b{display:block;color:var(--purple);margin-bottom:3px;font-weight:550}
+footer{border-top:1px solid var(--rule);padding:20px 0 32px;margin-top:30px;gap:12px;font-size:12px;line-height:1.75;color:var(--gray)}
+footer span:last-child{font:11px var(--mono);letter-spacing:.6px}
+@media(min-width:811px) and (max-height:810px){header{padding:12px 0}.logo{font-size:25px}.heading{margin:14px 0 13px}.heading h1{font-size:28px}.row,.trade{min-height:30px;margin-bottom:10px}.onbar{padding-bottom:9px}.option{padding:9px}.option img{max-width:76px}.caption{padding:9px 0}}
+@media(max-width:1000px){.logo b,.heading p{display:none}.views{gap:13px}.grid{grid-template-columns:minmax(0,1fr) 235px;gap:22px}body{padding:0 23px}.option img{width:62px}.option b{font-size:14px}.option small{font-size:11.5px}}
+@media(max-width:810px){
+ .grid{display:flex;flex-direction:column;gap:0}.main{display:contents}.row,figure,aside,.description{width:100%}.row{order:1}figure{order:2}aside{order:3}.description{order:4;margin-top:20px}.onbar{order:1;width:100%}
+ .trade{display:none}#testnote{display:none}#picks{grid-template-columns:repeat(3,1fr);gap:2px;border:0}
+ .option{display:block;text-align:left;white-space:nowrap;padding:10px 8px;border:1px solid var(--rule)}
+ .option[aria-pressed=true]{border-color:var(--purple)}.option[aria-pressed=true]::before{display:none}
+ .option b{font-size:13px}.option .code{margin-right:5px}.option small,.option img{display:none}
+ footer{display:block;margin-top:19px}footer span:last-child{display:block;margin-top:7px}header{padding:17px 0 15px}.heading{margin:19px 0 13px}
+ #mobileTest{display:block!important;color:var(--purple);font-size:13px;margin-top:10px}
+}
+@media(max-width:540px){body{padding:0 14px}.logo{font-size:23px}.toplinks{font-size:12px;gap:10px}.heading{margin-top:15px}.heading h1{font-size:24px}.views{gap:12px}.views button{font-size:12px}#compare{padding:3px 7px;font-size:12px;height:28px}#compare svg{width:13px}.row{margin-bottom:7px}.option b{font-size:12px}.option{padding:10px 3px;text-align:center}.option .code{font-size:12px}.caption{font-size:11px;padding:9px 0 12px}.onbar{gap:2px}.onbar label{font-size:12px;gap:3px}.onbar select{font-size:12px;padding:5px 1px}#swap{font-size:18px;padding:0 4px}.description h2{font-size:21px}.description{padding-top:11px;margin-top:15px}.grip{width:29px;height:29px}}
+@media(max-width:410px){.toplinks a{font-size:11px}header{flex-wrap:wrap;gap:8px}}
+@media(max-width:360px){.toplinks{gap:6px;font-size:11px}.logo{font-size:20px}#compare svg,.onbar label span{display:none}.views{gap:9px}.option b{font-size:11px}.heading h1{font-size:22px}.caption{flex-wrap:wrap}#picks{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Amethystium<b>MATERIAL STUDIES</b></div>
+<div class="toplinks"><a id="board" href="D-Overview.jpg" target="_blank" rel="noopener">六款总览 ↗</a><a href="D1-C_D2-D.jpg" target="_blank" rel="noopener">搭配图 ↗</a><a href="D-Craft.pdf" target="_blank" rel="noopener">PDF 图册 ↗</a></div>
+</header>
+<div class="heading"><h1>D 系列工艺对照</h1><p>D1 六边晶面　宽 24 mm　　／　　D2 晶盾全标　高 40 mm</p></div>
+<main class="grid">
+<section class="main" aria-label="预览">
+<div class="row">
+<nav class="views" aria-label="切换视角">
+<button type="button" data-v="pair" aria-pressed="true">两款全貌</button>
+<button type="button" data-v="detail1" aria-pressed="false">D1 特写</button>
+<button type="button" data-v="detail2" aria-pressed="false">D2 特写</button>
+</nav>
+<button id="compare" type="button" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 4H7V16H2ZM13 4H18V16H13ZM10 1V19" stroke="currentColor" fill="none" stroke-width="1.5"/></svg><span>双图对比</span></button>
+</div>
+<div class="onbar" id="onbar" hidden>
+<label><span>左图</span><select id="left" aria-label="左图工艺"></select></label><button id="swap" type="button" title="交换两款工艺" aria-label="交换两款工艺">⇄</button>
+<label><span>右图</span><select id="right" aria-label="右图工艺"></select></label>
+</div>
+<figure>
+<div id="plate">
+<img class="duo" alt="" id="other" draggable="false">
+<img id="primary" alt="晶盾全标与六边晶面" draggable="false" src="images/D-faceted-pair.jpg">
+<input type="range" value="50" min="0" max="100" class="duo" id="slide" aria-label="拖动分界线查看两款工艺">
+<div class="duo splitter"><span class="grip"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7L3 12L8 17M16 7L21 12L16 17" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
+</div>
+<figcaption class="caption"><span id="cap"></span><a href="images/D-faceted-pair.jpg" target="_blank" rel="noopener" id="full">查看原图 ↗</a><a href="#" id="secondfull" target="_blank" rel="noopener" hidden>右图 ↗</a></figcaption>
+</figure>
+<div class="description" aria-live="polite">
+<div id="firstDesc"></div>
+<div id="secondDesc" hidden></div>
+<p id="mobileTest" hidden></p>
+</div>
+</section>
+<aside>
+<div class="trade"><span id="selectorTitle">选工艺</span><span> A — F </span></div>
+<div id="picks"></div>
+<p id="testnote"></p>
+</aside>
+</main>
+<footer><span>数字工艺预览。实物颜色、光泽与加工细节以首样为准。</span><span>d1-alpha-01　/　d2-alpha-03</span></footer>
+<script type="application/json" id="craftdata">[
+ {
+  "code": "A",
+  "slug": "polished",
+  "title": "平磨仿珐琅",
+  "en": "POLISHED ENAMEL",
+  "sub": "金线与色面齐平",
+  "line": "金线和填色一起研平，反光能跨过多块晶面。",
+  "note": "D1 的晶根保留了细密的金线。D2 的星轨与铭牌轮廓清楚，适合作为首样的比较基准。",
+  "test": "观察金线与填色的交界，确认磨平后 D2 冠顶的细线仍然连续。",
+  "one": "整片反光掠过中央大晶面",
+  "two": "平整的金线穿过白色星轨",
+  "assets": [
+   "images/A-polished-pair.jpg",
+   "images/A-polished-D1.jpg",
+   "images/A-polished-D2.jpg"
+  ],
+  "closeups": [
+   "沿着中央大晶面看，亮带越过金线，浅紫和深紫在同一平面上反光。",
+   "冠尖处的金线与紫色填料齐平。观察反光经过细线时，白色星轨是否仍然清楚。"
+  ]
+ },
+ {
+  "code": "B",
+  "slug": "recessed",
+  "title": "凹面烤漆",
+  "en": "SOFT ENAMEL",
+  "sub": "拉丝金线高出色面",
+  "line": "香槟金隔线高出漆面，斜光在每格边缘投下细影。",
+  "note": "D1 外圈的折角更清晰。D2 的冠顶窄格较多，凹面过深时，暗部容易连成一片。",
+  "test": "先看 D1 晶根、D2 冠尖的积漆和露底，再决定凹槽深度。",
+  "one": "金线内壁和漆面边缘的阴影",
+  "two": "冠尖与小格的填色深度",
+  "assets": [
+   "images/B-recessed-pair.jpg",
+   "images/B-recessed-D1.jpg",
+   "images/B-recessed-D2.jpg"
+  ],
+  "closeups": [
+   "拉丝面把反光摊开。晶簇底部的细格更容易看出金线的高度。",
+   "冠尖的紫色漆面低于金线。斜光下，窄格内的阴影比宽格更明显。"
+  ]
+ },
+ {
+  "code": "C",
+  "slug": "guilloche",
+  "title": "玑镂透彩",
+  "en": "GUILLOCHÉ",
+  "sub": "透紫层下的金属波纹",
+  "line": "波纹刻在金属底上，透过紫色罩层显出明暗。",
+  "note": "D1 的宽晶面能容纳连续波纹，正面仍读得出金线和轮廓。D2 用素白星轨衬托带纹晶冠。",
+  "test": "先在一块宽晶面和一块窄晶面试纹距与透色浓度，避开过强的白色反光。",
+  "one": "波纹在大晶面上连续展开",
+  "two": "晶冠纹路与素白星轨相接",
+  "assets": [
+   "images/C-guilloche-pair.jpg",
+   "images/C-guilloche-D1.jpg",
+   "images/C-guilloche-D2.jpg"
+  ],
+  "closeups": [
+   "沿着大晶面由上往下看，波纹在相邻的紫色块之间延续，夜紫底保持素面。",
+   "晶冠上的纹路较疏，中央晶面上的弧纹更密，两侧白色星轨保持素面。"
+  ]
+ },
+ {
+  "code": "D",
+  "slug": "faceted",
+  "title": "立体切面",
+  "en": "FACETED RELIEF",
+  "sub": "抬高晶簇，保留斜切边",
+  "line": "中央晶簇高出底面，每块晶面都有独立的斜切边。",
+  "note": "D2 的晶冠、盾框与晶簇分成三个层次。D1 的内圈比较密，切边宽度会影响紫色面的大小。",
+  "test": "先试中央晶簇的高度和切边宽度，核对边角触感与细小金线的完整性。",
+  "one": "晶簇外缘的高度与切面转折",
+  "two": "晶冠与盾面的前后层次",
+  "assets": [
+   "images/D-faceted-pair.jpg",
+   "images/D-faceted-D1.jpg",
+   "images/D-faceted-D2.jpg"
+  ],
+  "closeups": [
+   "晶簇抬高后在衬底上投下细影。斜切的小面将同一块紫色分出亮部与暗部。",
+   "晶冠的亮边与盾框的暗面相接，左侧亮紫长格沿着星轨收窄。"
+  ]
+ },
+ {
+  "code": "E",
+  "slug": "nacre",
+  "title": "贝母镶嵌",
+  "en": "MOTHER OF PEARL",
+  "sub": "紫色贝片与白色珠光",
+  "line": "紫色贝片顺着晶面铺开，白色星轨带一点冷光。",
+  "note": "D1 的亮面能看到连续的生长纹。D2 的白色星轨与紫色晶冠相邻，珠光最明显。",
+  "test": "先选大晶面试嵌。窄格如难以切片，可单独试配同色珠光填料。",
+  "one": "贝片上深浅相间的生长纹",
+  "two": "星轨白色珠光与紫色晶冠",
+  "assets": [
+   "images/E-nacre-pair.jpg",
+   "images/E-nacre-D1.jpg",
+   "images/E-nacre-D2.jpg"
+  ],
+  "closeups": [
+   "生长纹横穿中央晶面，相邻贝片的纹路方向和光泽略有变化。",
+   "白色星轨透出淡淡的冷色珠光，和晶冠上的染紫贝片相呼应。"
+  ]
+ },
+ {
+  "code": "F",
+  "slug": "foil",
+  "title": "烫金压凸",
+  "en": "FOIL & EMBOSS",
+  "sub": "棉纸印紫，金线起凸",
+  "line": "将隔线换成烫金箔，沿线压凸，紫色保持平印。",
+  "note": "D1 可作卡片上的独立小标。D2 保留暖白铭文，星轨让纸色透出，方便观察金线与纸纹的关系。",
+  "test": "用选定纸张试烫，检查金线断点、套准和铭牌字腔。",
+  "one": "压凸金箔与平印色面的交界",
+  "two": "纸白星轨与冠顶金线",
+  "assets": [
+   "images/F-foil-pair.jpg",
+   "images/F-foil-D1.jpg",
+   "images/F-foil-D2.jpg"
+  ],
+  "closeups": [
+   "沿着外圈金线看，压凸的边缘比平印的紫色略高，箔面能看到细小纸纹。",
+   "星轨白格保留棉纸本色。注意金箔与浅紫色细面交接的位置。"
+  ]
+ }
+]</script>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const cards=JSON.parse(byId('craftdata').textContent);
+const views=['pair','detail1','detail2'];
+const label=['左侧 D1 六边晶面　·　右侧 D2 晶盾全标','D1 六边晶面','D2 晶盾全标'];
+const plate=byId('plate'),slider=byId('slide'),selL=byId('left'),selR=byId('right'),picks=byId('picks');
+const viewButtons=[...document.querySelectorAll('[data-v]')];
+let main=3,ref=2,v=0,split=false;
+function file(i,view){ return cards[i].assets[view]; }
+function nameOf(i){return cards[i].code+' '+cards[i].title;}
+function selectLeft(i){ if(i===ref) ref=main; main=i; paint(); }
+function compareWith(i){ if(i===main) main=ref; ref=i; paint(); }
+function readHash(){
+ const m=/^#([A-F])(?:-([A-F]))?-(pair|detail1|detail2)$/.exec(location.hash);
+ if(m){
+  main=cards.findIndex(o=>o.code===m[1]);v=views.indexOf(m[3]);
+  split=!!m[2]&&m[1]!==m[2];
+  ref=split?cards.findIndex(o=>o.code===m[2]):(main===3?2:3);
+ }
+}
+function progress(){
+  const t=slider.value;
+  plate.style.setProperty('--cut',t+'%');
+  slider.setAttribute('aria-valuetext',nameOf(main)+' '+t+'%，'+nameOf(ref)+' '+(100-t)+'%');
+}
+function describe(i,target){
+ const o=cards[i],h=document.createElement('h2'),b=document.createElement('b'),p=document.createElement('p');
+ b.textContent=o.code;h.append(b,o.title);
+ p.textContent=v===0?o.note:o.closeups[v-1];
+ target.replaceChildren(h,p);
+}
+function paint(){
+ const f=file(main,v),r=file(ref,v);
+ const image=byId('primary'),second=byId('other');
+ if(image.getAttribute('src')!==f)image.src=f;
+ image.alt=nameOf(main)+' · '+label[v];
+ if(split&&second.getAttribute('src')!==r)second.src=r;
+ second.alt=split?nameOf(ref)+' · '+label[v]:'';
+ for(const [i,b] of viewButtons.entries())b.setAttribute('aria-pressed',i===v);
+ [...picks.children].forEach((b,i)=>b.setAttribute('aria-pressed',main===i));
+ selL.value=main;selR.value=ref;
+ byId('compare').setAttribute('aria-pressed',split);
+ byId('compare').querySelector('span').textContent=split?'退出对比':'双图对比';
+ byId('onbar').hidden=!split;
+ plate.classList.toggle('splitting',split);
+ plate.classList.toggle('close',v!==0);
+ byId('selectorTitle').textContent=split?'更换左图':'选工艺';
+ const paper=split&&v===0&&[main,ref].includes(5);
+ byId('cap').textContent=split?(paper?'纸样构图不同，切至特写可对位比较':'拖动分界线，比较同一处细节'):label[v];
+ byId('board').href=['D-Overview.jpg','D1-Details.jpg','D2-Details.jpg'][v];
+ byId('full').href=f;byId('full').textContent=split?'左图 ↗':'查看原图 ↗';
+ byId('secondfull').hidden=!split;byId('secondfull').href=r;
+ describe(main,byId('firstDesc'));
+ byId('secondDesc').hidden=!split;
+ if(split)describe(ref,byId('secondDesc'));
+ const test=split?(cards[main].code+' · '+cards[main].test+'\n'+cards[ref].code+' · '+cards[ref].test):cards[main].test;
+ byId('mobileTest').textContent='首样核对\n'+test;
+ const h=document.createElement('b');h.textContent='首样核对';
+ byId('testnote').replaceChildren(h,test);
+ progress();
+ const hash='#'+cards[main].code+(split?'-'+cards[ref].code:'')+'-'+views[v];
+ if(location.hash!==hash){try{history.replaceState(null,'',hash)}catch(e){/* available without saved state */}}
+}
+cards.forEach((o,i)=>{
+ for(const select of [selL,selR])select.add(new Option(nameOf(i),i));
+ const button=document.createElement('button'),img=document.createElement('img'),info=document.createElement('div'),name=document.createElement('b'),letter=document.createElement('span'),hint=document.createElement('small');
+ button.type='button';button.className='option';button.setAttribute('aria-label',nameOf(i));img.alt='';img.src=file(i,1);
+ letter.className='code';letter.textContent=o.code;name.append(letter,o.title);
+ hint.textContent=o.sub;info.append(name,hint);button.append(img,info);picks.append(button);
+ button.addEventListener('click',()=>selectLeft(i));
+});
+for(const [i,b] of viewButtons.entries())b.addEventListener('click',()=>{v=i;paint();});
+byId('compare').addEventListener('click',()=>{split=!split;slider.value=50;paint()});
+byId('swap').addEventListener('click',()=>{[main,ref]=[ref,main];paint()});
+selL.addEventListener('change',()=>selectLeft(Number(selL.value)));
+selR.addEventListener('change',()=>compareWith(Number(selR.value)));
+slider.addEventListener('input',progress);
+window.addEventListener('hashchange',()=>{readHash();paint()});
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.matches('select,input'))return;
+ if(/^[a-f]$/i.test(e.key)){selectLeft(e.key.toUpperCase().charCodeAt(0)-65);return;}
+ if(e.key==='Escape'&&split){split=false;paint();}
+});
+readHash();paint();
+</script>
+</body>
+</html>

@@ -14,6 +14,8 @@
 
 ## 设计过程
 
+[D 系列工艺预览](Amethystium_Logo/D_Craft_Previews/README.md) · [六款总览](Amethystium_Logo/D_Craft_Previews/D-Overview.jpg) · [工艺图册与实寸校样](Amethystium_Logo/D_Craft_Previews/D-Craft.pdf)
+
 [三款原图与矢量稿对照](Amethystium_Logo/Crystal_Emblems/comparison.png) · [矢量母版与透明图](Amethystium_Logo/Crystal_Emblems/README.md) · [方章修复及实寸校样](Amethystium_Logo/Crystal_Emblems/review.pdf) · [材质与星轨配色](Amethystium_Logo/D-Alpha-01/README.md)
 
 [早期 Amethystium Logo](Amethystium_Logo/) 由 DALL·E 生成，Amethystium 制作 Illustrator 文件。
